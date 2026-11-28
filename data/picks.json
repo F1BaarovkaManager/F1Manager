@@ -1104,6 +1104,17 @@
         ],
         "team": "Ferrari",
         "timestamp": "2026-11-21T00:27:58.951Z"
+      },
+      "23": {
+        "drivers": [
+          "Verstappen",
+          "Hamilton",
+          "Antonelli",
+          "Hulkenberg",
+          "Colapinto"
+        ],
+        "team": "Red Bull Racing",
+        "timestamp": "2026-11-28T18:00:05.964Z"
       }
     },
     "Vzoom": {
