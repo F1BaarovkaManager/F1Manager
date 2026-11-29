@@ -383,6 +383,17 @@
         ],
         "team": "Racing Bulls",
         "timestamp": "2026-11-21T08:28:32.212Z"
+      },
+      "23": {
+        "drivers": [
+          "Verstappen",
+          "Piastri",
+          "Lawson",
+          "Gasly",
+          "Hulkenberg"
+        ],
+        "team": "Mercedes",
+        "timestamp": "2026-11-29T13:06:59.124Z"
       }
     },
     "F17": {
