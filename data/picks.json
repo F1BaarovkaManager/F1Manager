@@ -1159,6 +1159,17 @@
         ],
         "team": "Red Bull Racing",
         "timestamp": "2026-11-28T18:00:05.964Z"
+      },
+      "24": {
+        "drivers": [
+          "Norris",
+          "Russel",
+          "Bortoleto",
+          "Lindblad",
+          "Hulkenberg"
+        ],
+        "team": "McLaren",
+        "timestamp": "2026-12-05T14:02:03.677Z"
       }
     },
     "Vzoom": {
