@@ -394,6 +394,17 @@
         ],
         "team": "Mercedes",
         "timestamp": "2026-11-29T13:06:59.124Z"
+      },
+      "24": {
+        "drivers": [
+          "Piastri",
+          "Lindblad",
+          "Norris",
+          "Lawson",
+          "Bortoleto"
+        ],
+        "team": "Red Bull Racing",
+        "timestamp": "2026-12-05T13:46:56.259Z"
       }
     },
     "F17": {
