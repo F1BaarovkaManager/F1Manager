@@ -1537,6 +1537,17 @@
         ],
         "team": "Racing Bulls",
         "timestamp": "2026-11-28T17:10:40.142Z"
+      },
+      "24": {
+        "drivers": [
+          "Bortoleto",
+          "Lindblad",
+          "Norris",
+          "Hadjar",
+          "Russel"
+        ],
+        "team": "Racing Bulls",
+        "timestamp": "2026-12-05T13:55:02.009Z"
       }
     }
   },
